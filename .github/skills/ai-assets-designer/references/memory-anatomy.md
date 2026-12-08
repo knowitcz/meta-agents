@@ -26,23 +26,28 @@ If you're designing on Claude Code but the actual need is glob-shaped (matches C
 
 ## Style — Extremely Dense (both harnesses)
 
-Model this project's own root `CLAUDE.md`: flat bullets, imperative, no explanatory prose, tables only for genuine lookups (e.g. a routing table). This file (or its Copilot equivalent) is injected into (almost) every session — every line is a recurring cost paid by every future invocation, not a one-time read. The broader the scope (project-wide > glob-scoped > directory-scoped), the stricter the brevity bar.
+Model this project's own root `CLAUDE.md`: flat bullets, imperative, each with its reason in one clause (`…, because …`, `…, so that …`) and no other prose, tables only for genuine lookups (e.g. a routing table). This file (or its Copilot equivalent) is injected into (almost) every session — every line is a recurring cost paid by every future invocation, not a one-time read. The broader the scope (project-wide > glob-scoped > directory-scoped), the stricter the brevity bar.
 
 ## Necessity Gate
 
-Every rule must pass all four:
+Every rule must pass all five:
 
 1. **Actionable** — tells the agent to do or avoid something concrete
 2. **Scoped correctly** — belongs at this level, not broader or narrower
 3. **Non-obvious** — a competent agent would not already do this unprompted
 4. **Unique** — not already stated at another level or inside a skill
+5. **Reasoned** — states why it exists (the failure it prevents, the constraint behind it) and, if it does not hold everywhere, when it applies. The reason lets an agent judge whether the rule covers the case at hand instead of applying it mechanically, and lets a human retire it once the reason is gone
 
-A rule failing any test gets removed or relocated, not kept "just in case."
+A rule failing any test gets removed or relocated, not kept "just in case." A rule whose reason nobody can name is flagged to the human, not guessed.
+
+## Applying Rules By Their Reason
+
+If the rule file does not say it yet, propose one bullet near the top: a rule applies where its reason applies; a rule skipped because its reason does not cover the case is named, with why, in the agent's output; deviating from a rule whose reason does apply is a question for the human.
 
 ## Self-Check (in addition to core-principles.md)
 
 - [ ] Every bullet passes the Necessity Gate?
-- [ ] No prose explanation — imperative only, matching the existing style in this harness's rule file?
+- [ ] Imperative, with the reason in one clause and no other prose?
 - [ ] Placed at the correct level — project-wide only if truly universal?
 - [ ] On Claude Code, if the actual need is glob-scoped (not directory-scoped), is that gap stated rather than papered over?
 - [ ] On Copilot, is `applyTo` the narrowest glob that actually covers the intended files?

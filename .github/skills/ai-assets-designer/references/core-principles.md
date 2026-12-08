@@ -37,6 +37,7 @@ Name the asset's job in 2–3 words. If it needs a conjunction ("and", "then", "
 - [ ] No domain knowledge inlined that belongs in a skill?
 - [ ] No project-wide convention duplicated that belongs in the rule file?
 - [ ] Output contract stated?
+- [ ] Every hard constraint in the asset ("always", "never", "must") carries its reason, so whoever follows it can tell when it applies?
 - [ ] Within the type's limit (see the Asset Type Classification in `SKILL.md`)?
 - [ ] Frontmatter/path match the active harness (see the Harness Storage Mapping in `SKILL.md`), not assumed from habit?
 

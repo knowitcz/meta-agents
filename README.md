@@ -25,7 +25,7 @@ Supporting references, loaded only when the flow needs them:
 | Needs its own scope, model, or tool-privilege boundary? | Agent | ≤200 lines |
 | Reusable knowledge/procedure loaded semi-dynamically? | Skill | Entry file ≤120 lines |
 | A human invokes it directly, once per use? | Command | No hard limit |
-| Expected to be (almost) always in context? | Rule | Extremely dense, no prose |
+| Expected to be (almost) always in context? | Rule | Extremely dense: imperative + its reason |
 
 If a request satisfies more than one row, it becomes one asset per row.
 

@@ -21,7 +21,7 @@ Use this skill when:
 | Does it need its own scope, model, or tool-privilege boundary? | Agent | ≤200 lines — see [references/agent-anatomy.md](references/agent-anatomy.md) |
 | Is it reusable knowledge/procedure loaded semi-dynamically, possibly by several agents? | Skill | Entry file ≤120 lines; split dense content into references — see [references/skill-anatomy.md](references/skill-anatomy.md) |
 | Is a human expected to invoke it directly, once per use? | Command | No hard limit, but extract anything shared into a skill/agent/rule instead of inlining — see [references/command-anatomy.md](references/command-anatomy.md) |
-| Is it expected to be (almost) always in context? | Rule | Extremely dense, no prose — see [references/memory-anatomy.md](references/memory-anatomy.md) |
+| Is it expected to be (almost) always in context? | Rule | Extremely dense: imperative + its reason — see [references/memory-anatomy.md](references/memory-anatomy.md) |
 
 If a request satisfies more than one row, split it into one asset per row — do not let one asset cover several rows.
 
